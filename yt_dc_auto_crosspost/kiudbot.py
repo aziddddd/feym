@@ -12,11 +12,8 @@ import os
 
 # Config
 YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@eymtv"
-DC_TOKEN = "INSERT_TOKEN_HERE"
-DC_ANNOUNCEMENT_CHANNEL_ID = 1525244086297034872
-
-
-
+DC_TOKEN = os.environ["DC_TOKEN"]
+DC_ANNOUNCEMENT_CHANNEL_ID = os.environ["DC_ANNOUNCEMENT_CHANNEL_ID"]
 
 POSTED_FILE = "posted_streams.json"
 intents = discord.Intents.default()
